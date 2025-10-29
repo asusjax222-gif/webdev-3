@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #scrollToTopBtn {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            border: none;
+            outline: none;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 18px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: background-color 0.3s;
+        }
+        #scrollToTopBtn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Welcome to My Portfolio</h1>
+    </header>
+
+    <section id="about">
+        <h2>___ABOUT ME___</h2>
+        <hr>
+        <img src="./image/f7b61ef39bd8813f494c3d896df7da05.jpg" alt="Profile photo of me" class="profile-img">
+        <hr>
+        <p>Hello! I'm Jayesh Shrivastava and a web developer passionate about creating clean, user-friendly websites. This portfolio (example) showcases my skills and projects. Note:- This portfoilio is made for college assigment doesnt refelect my real skill data or anything ...!!</p>
+    </section>
+
+    <hr class="separator">
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Good</th>
+                    <th>Tools</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML/CSS</td>
+                    <td>Expert</td>
+                    <td>VS Code, Browser DevTools</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                    <td>Node.js, React</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Beginner</td>
+                    <td>Jupyter, Flask</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr class="separator">
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal anime page built with HTML and CSS.</p>
+            <a href="https://github.com/asusjax222-gif/SIDE-PROJECTS" class="button-link">Click Me</a>
+        </div>
+        <div class="project">
+            <h3>calculator</h3>
+            <p>A Python app that calculate daily calorie .</p>
+            <a href="https://github.com/asusjax222-gif/daily_calorie_tracker" class="button-link">Click Me</a>
+        </div>
+    </section>
+
+    <hr class="separator">
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Jayesh's Portfolio. All rights reserved.</p>
+        <p>Made by Jayesh Shrivastava</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/jayesh-shrivastava-7404a2384/" target="_blank">LinkedIn</a> | 
+            <a href="https://github.com/asusjax222-gif" target="_blank">GitHub</a>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" title="Go to top">↑</button>
+
+    <script>
+        const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+        window.addEventListener("scroll", () => {
+            if (window.pageYOffset > 100) {
+                scrollToTopBtn.style.display = "block";
+            } else {
+                scrollToTopBtn.style.display = "none";
+            }
+        });
+
+        scrollToTopBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+   
+
+
+   
